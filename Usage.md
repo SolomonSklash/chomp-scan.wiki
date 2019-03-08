@@ -30,7 +30,8 @@ Screenshots can optionally be taken of discovered resolvable domains using [aqua
 ### Port scanning
 Chomp scan uses two tools for port scanning: [masscan](https://github.com/robertdavidgraham/masscan) and [nmap](https://www.nmap.org/).
 
-Masscan is required to be run as root, and therefore a prompt will appear when using masscan asking whether you want to re-run the scan as root, skip masscan altogether, or to be prompted to enter the sudo password when masscan runs. The last option will make the scan hang until the password is entered, so make sure this is what you want to do before selecting it. The alternatives are to re-run the scan as root, or to simply skip masscan. Nmap will still run if this option is selected.
+Masscan is required to be run as root, and therefore a prompt will appear when using masscan asking whether you want to re-run the scan as root, skip masscan altogether, or to be prompted to enter the sudo password when masscan runs. The last option will make the scan hang until the password is entered, so make sure this is what you want to do before selecting it. The alternatives are to re-run the scan as root, or to simply skip masscan. Nmap will still run if this option is selected. 
+However, if you are using Notica, a notification will be sent when the sudo password is needed for masscan. This way you can let the scan run until masscan needs your password and not worry that it will hang without you knowing about it.
 
 Nmap is run with all output options set, e.g. `-oA`, resulting in three output files. The XML output file, `nmap-output.xml`, uses the fantastic [nmap-bootstrap-xsl](https://github.com/honze-net/nmap-bootstrap-xsl/) style sheet to format the output.
 
