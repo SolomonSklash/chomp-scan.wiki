@@ -80,8 +80,15 @@ Usage of Chomp Scan:
                  (optional) Display this help page.
 ```
 ### The Configuration File
-Chomp Scan supports the use of a configuration file to pick tools, set wordlists, and choose other settings. This provides the most granular control over all of possible options and is the recommended way of running Chomp Scan. See the [config file](https://github.com/SolomonSklash/chomp-scan/wiki/Configuration-File) wiki page for details.
+Chomp Scan supports the use of a configuration file to pick tools, set wordlists, and choose other settings. This provides the most granular control over all of possible options and is the recommended way of running Chomp Scan. See the [Configuration File](https://github.com/SolomonSklash/chomp-scan/wiki/Configuration-File) wiki page for details.
 ### Interactive Mode
 Interactive mode is a special mode that allows you to select each scanning phase and wordlist as the scan runs. Prompts will appear at each phase asking what tools and lists to use. It can be started by using the `-I` flag by itself from the command line. This mode cannot be combined with non-interactive mode (`-D`).
 ### Non-Interactive Mode
+Non-interactive mode allows you to start running Chomp Scan quickly without needing to look through and decide on each possible option and wordlist. It uses the following defaults:
+* Subdomain enumeration wordlist: short.
+* Content discovery wordlist: small.
+* Aquatone screenshots: yes.
+* Portscanning: yes.
+* Information gathering: yes.
+* Domains to scan: all unique discovered.
 ## Output
