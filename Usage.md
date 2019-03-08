@@ -8,6 +8,7 @@ There are 4 primary modes or ways of Chomp Scan. They are:
 
 ### The CLI
 
+The complete list of flags is below:
 ```
 chomp-scan.sh -u example.com -a d short -cC large -p -o path/to/directory
 
@@ -53,3 +54,5 @@ Usage of Chomp Scan:
         -h
                  (optional) Display this help page.
 ```
+### The config file
+See the config file wiki page for details.
