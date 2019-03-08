@@ -2,9 +2,7 @@
 ## General Usage
 Chomp Scan allows you to use multiple tools in a chain, feeding the results of one into the next. Depending on the usage mode, you can pick which tools to use. You can also select a range of other options, like whether to use HTTP or HTTPS to access URLs, what output directory to use, what wordlists to use, etc.
 
-Chomp Scan begins with the domain name you would like to scan. During every run, subdomain enumeration will be performed. This generates the input for all other tools. This can be done with one of the three built-in named wordlists, SHORT, LONG, and HUGE, or with a custom wordlist you provide. A blacklist file can be supplied, which will prevent certain domain names from being scanned. Not that this will not prevent them from being resolved, but only from being used in later tools.
-
-## Output
+Chomp Scan begins with the domain name you would like to scan. During every run, subdomain enumeration will be performed. This generates the input for all other tools. This can be done with one of the three built-in named wordlists, SHORT, LONG, and HUGE, or with a custom wordlist you provide. A blacklist file can be supplied, which will prevent certain domain names from being scanned. Not that this will not prevent them from being resolved, but only from being used in later tools. HTTPS is the defaults for all URLs, but this can be changed via the `-H` flag.
 
 ## Phases
 Scanning is performed in up to four different phases:
@@ -33,6 +31,7 @@ There are 4 primary modes or ways of Chomp Scan. They are:
 * Interactive mode
 
 ### The CLI
+CLI mode is similar to any other command lined-based tool. The -h help command is self-explanatory and describes each command and its arguments.
 
 The complete list of flags is below:
 ```
@@ -81,6 +80,7 @@ Usage of Chomp Scan:
                  (optional) Display this help page.
 ```
 ### The config file
-See the [config file](https://github.com/SolomonSklash/chomp-scan/wiki/Configuration-File) wiki page for details.
+Chomp Scan supports the use of a configuration file to pick tools, set wordlists, and choose other settings. This provides the most granular control over all of possible options and is the recommended way of running Chomp Scan. See the [config file](https://github.com/SolomonSklash/chomp-scan/wiki/Configuration-File) wiki page for details.
 ### Non-Interactive Mode
 ### Interactive Mode
+## Output
