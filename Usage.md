@@ -1,4 +1,11 @@
 # Usage
+## General Usage
+Chomp Scan allows you to use multiple tools in a chain, feeding the results of one into the next. Depending on the usage mode, you can pick which tools to use. You can also select a range of other options, like whether to use HTTP or HTTPS to access URLs, what output directory to use, what wordlists to use, etc.
+
+Chomp Scan begins with the domain name you would like to scan. During every run, subdomain enumeration will be performed. This generates the input for all other tools. This can be done with one of the three built-in named wordlists, SHORT, LONG, and HUGE, or with a custom wordlist you provide.
+
+## Phases
+
 ## Modes
 There are 4 primary modes or ways of Chomp Scan. They are:
 * The CLI
@@ -56,3 +63,5 @@ Usage of Chomp Scan:
 ```
 ### The config file
 See the [config file](https://github.com/SolomonSklash/chomp-scan/wiki/Configuration-File) wiki page for details.
+### Non-Interactive Mode
+### Interactive Mode
