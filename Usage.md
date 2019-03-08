@@ -23,10 +23,11 @@ All discovered domains, whether they resolve or not, are stored in `all_discover
 [Altdns](https://github.com/infosec-au/altdns) can optionally be run in conjunction with massdns, in order to generate and resolve additional domains based on patterns and frequently used subdomain names.
 
 ### Screenshots
-Screenshots can optionally be taken of discovered resolvable domains using [aquatone](https://github.com/michenriksen/aquatone).
+Screenshots can optionally be taken of discovered resolvable domains using [aquatone](https://github.com/michenriksen/aquatone). The resulting screenshots and HTML report is located in the `aquatone` subdirectory beneath the main output directory.
 
 ### Port scanning
 Chomp scan uses two tools for port scanning: [masscan](https://github.com/robertdavidgraham/masscan) and [nmap](https://www.nmap.org/).
+
 Masscan is required to be run as root, and therefore a prompt will appear when using masscan asking whether you want to re-run the scan as root, skip masscan altogether, or to be prompted to enter the sudo password when masscan runs. The last option will make the scan hang until the password is entered, so make sure this is what you want to do before selecting it. The alternatives are to re-run the scan as root, or to simply skip masscan. Nmap will still run if this option is selected.
 
 Nmap is run with all output options set, e.g. `-oA`, resulting in three output files. The XML output file, `nmap-output.xml`, uses the fantastic [nmap-bootstrap-xsl](https://github.com/honze-net/nmap-bootstrap-xsl/) style sheet to format the output.
