@@ -137,6 +137,7 @@ Below is a breakdown of the output of each different tool, and the parsing, if a
 | dnscan | `dnscan-ips.txt`, `dnscan-domains.txt` | None |
 | subfinder | `subfinder-domains.txt` | None|
 | sublist3r | `sublist3r-output.txt` | None |
+| amass | `amass-output.txt` | None |
 | altdns | `altdns-output.txt` | None |
 | massdns | `massdns-appended.txt`, `massdns-CNAMEs.txt`, `massdns-result.txt ` | None |
 | aquatone | `aquatone/` directory, `aquatone_report.html`, `aquatone_urls.txt`, `headers/`, `html/`, `screenshots/` | None |
