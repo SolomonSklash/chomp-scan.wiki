@@ -27,8 +27,8 @@ The output of ffuf and gobuster is parsed to remove empty results and to make in
 There are 4 primary modes or ways of Chomp Scan. They are:
 * The CLI
 * The config file
-* Non-interactive mode
 * Interactive mode
+* Non-interactive mode
 
 ### The CLI
 CLI mode is similar to any other command lined-based tool. The -h help command is self-explanatory and describes each command and its arguments.
@@ -79,8 +79,9 @@ Usage of Chomp Scan:
         -h
                  (optional) Display this help page.
 ```
-### The config file
+### The Configuration File
 Chomp Scan supports the use of a configuration file to pick tools, set wordlists, and choose other settings. This provides the most granular control over all of possible options and is the recommended way of running Chomp Scan. See the [config file](https://github.com/SolomonSklash/chomp-scan/wiki/Configuration-File) wiki page for details.
-### Non-Interactive Mode
 ### Interactive Mode
+Interactive mode is a special mode that allows you to select each scanning phase and wordlist as the scan runs. Prompts will appear at each phase asking what tools and lists to use. It can be started by using the `-I` flag by itself from the command line. This mode cannot be combined with non-interactive mode (`-D`).
+### Non-Interactive Mode
 ## Output
