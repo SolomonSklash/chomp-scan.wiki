@@ -14,7 +14,7 @@ Scanning is performed in up to four different phases:
 * Content discovery (optional)
 ### Subdomain Enumeration
 Subdomain enumeration is always performed, using one or more of [dnscan](https://github.com/rbsec/dnscan), [subfinder](https://github.com/subfinder/subfinder), and [sublist3r](https://github.com/aboul3la/Sublist3r), plus [massdns](https://github.com/blechschmidt/massdns). Massdns is always run, in order to find valid domains that resolve to an IP address.  
-All discovered domains, whether they resolve or not, are stored in `all_discovered_domains.txt`. All resolved domains are stored in `all_resolved_domains.txt`. All discovered IP address are stored in `all_discovered_ips.txt`. See [Output](https://github.com/SolomonSklash/chomp-scan/wiki/Usage/_edit#output) for more information on how and where output is stored.  
+All discovered domains, whether they resolve or not, are stored in `all_discovered_domains.txt`. All resolved domains are stored in `all_resolved_domains.txt`. All discovered IP address are stored in `all_discovered_ips.txt`. See [Output](https://github.com/SolomonSklash/chomp-scan/wiki/Usage/#output) for more information on how and where output is stored.  
 [Altdns](https://github.com/infosec-au/altdns) can optionally be run in conjunction with massdns, in order to generate and resolve additional domains based on patterns and frequently used subdomain names.
 ### Screenshots
 Screenshots can optionally be taken of discovered resolvable domains using [aquatone](https://github.com/michenriksen/aquatone).
@@ -23,7 +23,7 @@ Information gathering can optionally be performed with [subjack](https://github.
 These tools are only run against resolvable domains to reduce false positives and speed up scan times. However some false positives are unavoidable, as some domains may resolve but only have ports open such as SSH and thus cannot be effectively assessed by web scanning tools.
 ### Content Discovery
 Content discovery can optionally be performed with [inception](https://github.com/proabiral/inception), [waybackurls](https://github.com/tomnomnom/waybackurls), [ffuf](https://github.com/ffuf/ffuf), [gobuster](https://github.com/OJ/gobuster), and [dirsearch](https://github.com/maurosoria/dirsearch).  
-The output of ffuf and gobuster is parsed to remove empty results and to make indentifying promising targets easier. See [Output](https://github.com/SolomonSklash/chomp-scan/wiki/Usage/_edit#output) for more details.
+The output of ffuf and gobuster is parsed to remove empty results and to make indentifying promising targets easier. See [Output](https://github.com/SolomonSklash/chomp-scan/wiki/Usage/#output) for more details.
 
 ## Modes
 There are 4 primary modes or ways of Chomp Scan. They are:
