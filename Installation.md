@@ -15,7 +15,7 @@ Chomp Scan uses multiple tools written in Go and thus requires a working Go inst
 All the tools that are pulled from Github and installed are placed in ~/bounty/tools. This directory is created for you by the install script. You can change this location by modifying the `TOOLS` variable.
 
 ### Paths
-Chomp Scan requires the tools it uses to be in a known place and checks for them before running. If you would like to run them from different directories, you will need to modify the various PATH variables at the top of the script, as well as the PATH checks further down.
+Chomp Scan requires the tools it uses to be in a known place and checks for them before running. If you would like to run them from different directories, you will need to modify the various PATH variables at the top of `chomp-scan.sh`, as well as the PATH checks further down.
 ```
    # Tool paths
    SUBFINDER=$(command -v subfinder);
