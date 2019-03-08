@@ -99,12 +99,12 @@ Interactive mode is a special mode that allows you to select each scanning phase
 
 ### Non-Interactive Mode
 Non-interactive mode allows you to start running Chomp Scan quickly without needing to look through and decide on each possible option and wordlist. It uses the following defaults:
-* Subdomain enumeration wordlist: short.
-* Content discovery wordlist: small.
-* Aquatone screenshots: yes.
-* Portscanning: yes.
-* Information gathering: yes.
-* Domains to scan: all unique discovered.
+* Subdomain enumeration wordlist: *short*.
+* Content discovery wordlist: *small*.
+* Aquatone screenshots: *yes*.
+* Portscanning: *yes*.
+* Information gathering: *yes*.
+* Domains to scan: *all unique discovered*.
 
 ## Output
 For each run of Chomp Scan, a timestamped output directory is created, based on the domain name provided. This allows multiple runs against the same domain without overwriting older data, and allows for easy grepping. Optionally, the `-o` flag can be used, passing it a valid writable directory to use for storing output.
