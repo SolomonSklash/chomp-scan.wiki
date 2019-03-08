@@ -2,11 +2,17 @@ Installing Chomp Scan is intended to be easy and straightforward. An installer s
 
 You can verify that your path is correct by running `echo $PATH` and making sure that you see `/home/YOUR_USER/go/bin` in it.
 
+### Supported Distributions
+Chomp Scan currently supports:
+* Kali Linux
+* Debian 9
+* Ubuntu 18.04
+
 ### Go
-Chomp Scan uses multiple tools written in Go and thus requires a working Go installation. Go is installed via the install script to make installation easier.
+Chomp Scan uses multiple tools written in Go and thus requires a working Go installation. Go is installed via the install script to make installation easier. If you already have a working Go install, you can comment out the `install_go` function in the installer under your distribution.
 
 ### Tools Directory
-All the tools that are pulled from Github and installed are placed in ~/bounty/tools. This directory is created for you by the install script.
+All the tools that are pulled from Github and installed are placed in ~/bounty/tools. This directory is created for you by the install script. You can change this location by modifying the `TOOLS` variable.
 
 ### Paths
 Chomp Scan requires the tools it uses to be in a known place and checks for them before running. If you would like to run them from different directories, you will need to modify the various PATH variables at the top of the script, as well as the PATH checks further down.
