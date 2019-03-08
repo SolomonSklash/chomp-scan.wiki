@@ -1,4 +1,12 @@
 # Usage
+## Modes
+There are 4 primary modes or ways of Chomp Scan. They are:
+* The CLI
+* The config file
+* Non-interactive mode
+* Interactive mode
+
+### The CLI
 
 ```
 chomp-scan.sh -u example.com -a d short -cC large -p -o path/to/directory
