@@ -121,4 +121,17 @@ Below is a breakdown of the output of each different tool, and the parsing, if a
 | altdns | `altdns-output.txt` | None |
 | massdns | `massdns-appended.txt`, `massdns-CNAMEs.txt`, `massdns-result.txt ` | None |
 | aquatone | `aquatone/` directory, `aquatone_report.html`, `aquatone_urls.txt`, `headers/`, `html/`, `screenshots/` | None |
-| masscan | `masscan-output.txt` | None | 
+| masscan | `masscan-output.txt` | None |
+| nmap | `nmap-output.gnmap`, `nmap-output.nmap`, `nmap-output.xml` | None |
+| gobuster | `gobuster/` directory, `gobuster/DOMAIN` | Each domain output file is parsed for the total number of each HTTP response code found. Each one can be easily seen by running `head -15 gobuster/*-parsed`. |
+| ffuf | `ffuf/` directory, `ffuf/DOMAIN` | Each domain output file is parsed for the total number of each HTTP response code found. Each one can be easily seen by running `head ffuf/*-parsed`. |
+| dirsearch | `dirsearch/` directory, `dirsearch/DOMAIN.txt` | None |
+| inception | `inception-output.txt` | None |
+| waybackurls | `waybackurls-output.txt` | None |
+| bfac | `bfac/` directory, `bfac/DOMAIN` | None |
+| nikto | `nikto/` directory, `nikto/DOMAIN.txt` | None |
+| whatweb | `whatweb/` directory, `whatweb/DOMAIN` | None |
+| wafw00f | `wafw00f/` directory, `wafw00f/DOMAIN` | None |
+| subjack | `subjack-https-output.txt`, `subjack-http-output.txt` | None |
+| corstest | `CORStest-output.txt` | None |
+| s3scanner | `s3scanner-output.txt` | None |
