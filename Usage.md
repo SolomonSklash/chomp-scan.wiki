@@ -55,4 +55,4 @@ Usage of Chomp Scan:
                  (optional) Display this help page.
 ```
 ### The config file
-See the config file wiki page for details.
+See the [config file](https://github.com/SolomonSklash/chomp-scan/wiki/Configuration-File) wiki page for details.
