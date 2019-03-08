@@ -7,6 +7,8 @@ Chomp Scan uses the concept of "interesting domains" to determine which domains 
 
 A notification can be sent when Chomp Scan has finished running via its [Notica](https://notica.us/) integration. Visit the Notica site and you will receive a unique URL parameter similar to `notica.us/?abcdEFGH`. Pass this URL parameter value to Chomp Scan via the command line flag `-n abcdEFGH` or through the [Configuration File](https://github.com/SolomonSklash/chomp-scan/wiki/Configuration-File). (Make sure *not* to include the question mark.) Then keep the Notica page open in a browser tab on your phone or computer and you will be notified when Chomp Scan is finished running.
 
+Chomp Scan supports limited canceling/skipping of tools by pressing Ctrl-c. This can sometimes have unintended side effects, so use with care.
+
 ## Phases
 Scanning is performed in up to five different phases:
 * Subdomain enumeration (always performed)
