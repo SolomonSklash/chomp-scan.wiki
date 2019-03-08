@@ -8,9 +8,10 @@ Chomp Scan uses the concept of "interesting domains" to determine which domains 
 A notification can be sent when Chomp Scan has finished running via its [Notica](https://notica.us/) integration. Visit the Notica site and you will receive a unique URL parameter similar to `notica.us/?abcdEFGH`. Pass this URL parameter value to Chomp Scan via the command line flag `-n abcdEFGH` or through the [Configuration File](https://github.com/SolomonSklash/chomp-scan/wiki/Configuration-File). (Make sure *not* to include the question mark.) Then keep the Notica page open in a browser tab on your phone or computer and you will be notified when Chomp Scan is finished running.
 
 ## Phases
-Scanning is performed in up to four different phases:
+Scanning is performed in up to five different phases:
 * Subdomain enumeration (always performed)
 * Screenshots (optional)
+* Port scanning
 * Information gathering (optional)
 * Content discovery (optional)
 
@@ -23,6 +24,12 @@ All discovered domains, whether they resolve or not, are stored in `all_discover
 
 ### Screenshots
 Screenshots can optionally be taken of discovered resolvable domains using [aquatone](https://github.com/michenriksen/aquatone).
+
+### Port scanning
+Chomp scan uses two tools for port scanning: [masscan](https://github.com/robertdavidgraham/masscan) and [nmap](https://www.nmap.org/).
+Masscan is required to be run as root, and therefore a prompt will appear when using masscan asking whether you want to re-run the scan as root, skip masscan altogether, or to be prompted to enter the sudo password when masscan runs. The last option will make the scan hang until the password is entered, so make sure this is what you want to do before selecting it. The alternatives are to re-run the scan as root, or to simply skip masscan. Nmap will still run if this option is selected.
+
+Nmap is run with all output options set, e.g. `-oA`, resulting in three output files. The XML output file, `nmap-output.xml`, uses the fantastic [nmap-bootstrap-xsl](https://github.com/honze-net/nmap-bootstrap-xsl/) style sheet to format the output.
 
 ### Information Gathering
 Information gathering can optionally be performed with [subjack](https://github.com/haccer/subjack), [CORStest](https://github.com/RUB-NDS/CORStest), [S3Scanner](https://github.com/sa7mon/S3Scanner),  [bfac](https://github.com/mazen160/bfac),  [whatweb](https://github.com/urbanadventurer/whatweb/), [wafw00f](https://github.com/EnableSecurity/wafw00f), and [nikto](https://github.com/sullo/nikto).  
