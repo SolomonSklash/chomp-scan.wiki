@@ -15,6 +15,10 @@ Scanning is performed in up to four different phases:
 ### Subdomain Enumeration
 Subdomain enumeration is always performed, using one or more of [dnscan](https://github.com/rbsec/dnscan), [subfinder](https://github.com/subfinder/subfinder), and [sublist3r](https://github.com/aboul3la/Sublist3r), plus [massdns](https://github.com/blechschmidt/massdns). Massdns is always run, in order to find valid domains that resolve to an IP address. All discovered domains, whether they resolve or not, are stored in `all_discovered_domains.txt`. All resolved domains are stored in `all_resolved_domains.txt`. All discovered IP address are stored in `all_discovered_ips.txt`.
 [Altdns](https://github.com/infosec-au/altdns) can optionally be run in conjunction with massdns, in order to generate and resolve additional domain names based on patterns and frequently used subdomain names.
+### Screenshots
+Screenshots can optionally be taken of discovered resolvable domains using[aquatone](https://github.com/michenriksen/aquatone).
+### Information Gathering
+Information gathering can optionally be performed with [subjack](https://github.com/haccer/subjack), [CORStest](https://github.com/RUB-NDS/CORStest), [S3Scanner](https://github.com/sa7mon/S3Scanner),  [bfac](https://github.com/mazen160/bfac),  [whatweb](https://github.com/urbanadventurer/whatweb/), [wafw00f](https://github.com/EnableSecurity/wafw00f), and [nikto](https://github.com/sullo/nikto).
 
 ## Modes
 There are 4 primary modes or ways of Chomp Scan. They are:
