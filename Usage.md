@@ -6,7 +6,7 @@ Chomp Scan begins with the domain name you would like to scan. During every run,
 
 Chomp Scan uses the concept of interesting domains to focus on which domains to target. These interesting domains are based on the interesting.txt text file in the root of the chomp-scan directory. This a custom list of potentially interesting/valuable subdomain prefixes that allows Chomp Scan to focus on the most promising targets and save you time. By default, Chomp Scan uses these domains as they are found in the subdomain enumeration phase to feed the tools of the remaining phases. This behavior can be changed to scan all discovered resolvable domains by passing the `-a` flag.
 
-A notification can be sent when Chomp Scan has finished running via its [Notica](https://notica.us/) integration. Visit the Notica site and you will receive a unique URL parameter similar to `notica.us/?xxxxxxxx`. Pass this URL parameter value to Chomp Scan via the command line flag `-n xxxxxxxx` or through the configuration file.
+A notification can be sent when Chomp Scan has finished running via its [Notica](https://notica.us/) integration. Visit the Notica site and you will receive a unique URL parameter similar to `notica.us/?abcdEFGH`. Pass this URL parameter value to Chomp Scan via the command line flag `-n abcdEFGH` or through the configuration file. (Make sure not to include the question mark.) Then keep the Notica page open in a browser tab on your phone or computer and you will be notified when Chomp Scan is finished running.
 
 ## Phases
 Scanning is performed in up to four different phases:
