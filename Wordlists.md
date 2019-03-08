@@ -5,15 +5,15 @@ A variety of wordlists are used, both for subdomain bruteforcing and content dis
 #### Subdomain Bruteforcing
 | Argument Name | Filename | Word Count | Description |
 | ------ | ------ | ------ | ------ |
-| short | subdomains-top1mil-20000.txt | 22k | From Seclists |
-| long | sortedcombined-knock-dnsrecon-fierce-reconng.txt | 102k | From Seclists |
-| huge | huge-200k.txt | 199k | Combination I made of various wordlists, including Seclists |
+| SHORT | subdomains-top1mil-20000.txt | 22k | From Seclists |
+| LONG | sortedcombined-knock-dnsrecon-fierce-reconng.txt | 102k | From Seclists |
+| HUGE | huge-200k.txt | 199k | Combination I made of various wordlists, including Seclists |
 
 #### Content Discovery
 | Argument Name | Filename | Word Count | Description |
 | ------ | ------ | ------ | ------ |
-| small | big.txt | 20k | From Seclists |
-| medium | raft-large-combined.txt | 167k | Combination of the raft wordlists in Seclists |
-| large | seclists-combined.txt | 215k | Larger combination of all the Discovery/DNS lists in Seclists |
-| xl | haddix_content_discovery_all.txt | 373k | Jason Haddix's all content discovery list |
-| xxl | haddix-seclists-combined.txt | 486k | Combination of the two previous lists |
+| SMALL | big.txt | 20k | From Seclists |
+| MEDIUM | raft-large-combined.txt | 167k | Combination of the raft wordlists in Seclists |
+| LARGE | seclists-combined.txt | 215k | Larger combination of all the Discovery/DNS lists in Seclists |
+| XL | haddix_content_discovery_all.txt | 373k | Jason Haddix's all content discovery list |
+| XXL | haddix-seclists-combined.txt | 486k | Combination of the two previous lists |
