@@ -14,7 +14,7 @@ Scanning is performed in up to four different phases:
 * Content discovery (optional)
 ### Subdomain Enumeration
 Subdomain enumeration is always performed, using one or more of [dnscan](https://github.com/rbsec/dnscan), [subfinder](https://github.com/subfinder/subfinder), and [sublist3r](https://github.com/aboul3la/Sublist3r), plus [massdns](https://github.com/blechschmidt/massdns). Massdns is always run, in order to find valid domains that resolve to an IP address.  
-All discovered domains, whether they resolve or not, are stored in `all_discovered_domains.txt`. All resolved domains are stored in `all_resolved_domains.txt`. All discovered IP address are stored in `all_discovered_ips.txt`. See [Output](https://github.com/SolomonSklash/chomp-scan/wiki/Usage/_edit#output) for more information on output.  
+All discovered domains, whether they resolve or not, are stored in `all_discovered_domains.txt`. All resolved domains are stored in `all_resolved_domains.txt`. All discovered IP address are stored in `all_discovered_ips.txt`. See [Output](https://github.com/SolomonSklash/chomp-scan/wiki/Usage/_edit#output) for more information on how and where output is stored.  
 [Altdns](https://github.com/infosec-au/altdns) can optionally be run in conjunction with massdns, in order to generate and resolve additional domain names based on patterns and frequently used subdomain names.
 ### Screenshots
 Screenshots can optionally be taken of discovered resolvable domains using [aquatone](https://github.com/michenriksen/aquatone).
