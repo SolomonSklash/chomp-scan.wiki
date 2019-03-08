@@ -36,8 +36,8 @@ The output of ffuf and gobuster is parsed to remove empty results and to make in
 
 ## Modes
 There are 4 primary modes or ways of Chomp Scan. They are:
+* The configuration file
 * The CLI
-* The config file
 * Interactive mode
 * Non-interactive mode
 
