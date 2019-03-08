@@ -2,9 +2,19 @@
 ## General Usage
 Chomp Scan allows you to use multiple tools in a chain, feeding the results of one into the next. Depending on the usage mode, you can pick which tools to use. You can also select a range of other options, like whether to use HTTP or HTTPS to access URLs, what output directory to use, what wordlists to use, etc.
 
-Chomp Scan begins with the domain name you would like to scan. During every run, subdomain enumeration will be performed. This generates the input for all other tools. This can be done with one of the three built-in named wordlists, SHORT, LONG, and HUGE, or with a custom wordlist you provide.
+Chomp Scan begins with the domain name you would like to scan. During every run, subdomain enumeration will be performed. This generates the input for all other tools. This can be done with one of the three built-in named wordlists, SHORT, LONG, and HUGE, or with a custom wordlist you provide. A blacklist file can be supplied, which will prevent certain domain names from being scanned. Not that this will not prevent them from being resolved, but only from being used in later tools.
+
+## Output
 
 ## Phases
+Scanning is performed in up to four different phases:
+* Subdomain enumeration (always performed)
+* Screenshots (optional)
+* Information gathering (optional)
+* Content discovery (optional)
+### Subdomain Enumeration
+Subdomain enumeration is always performed, using one or more of [dnscan](https://github.com/rbsec/dnscan), [subfinder](https://github.com/subfinder/subfinder), and [sublist3r](https://github.com/aboul3la/Sublist3r), plus [massdns](https://github.com/blechschmidt/massdns). Massdns is always run, in order to find valid domains that resolve to an IP address. All discovered domains, whether they resolve or not, are stored in `all_discovered_domains.txt`. All resolved domains are stored in `all_resolved_domains.txt`. All discovered IP address are stored in `all_discovered_ips.txt`.
+[Altdns](https://github.com/infosec-au/altdns) can optionally be run in conjunction with massdns, in order to generate and resolve additional domain names based on patterns and frequently used subdomain names.
 
 ## Modes
 There are 4 primary modes or ways of Chomp Scan. They are:
