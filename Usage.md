@@ -12,14 +12,17 @@ Scanning is performed in up to four different phases:
 * Screenshots (optional)
 * Information gathering (optional)
 * Content discovery (optional)
+
 ### Subdomain Enumeration
 Subdomain enumeration is always performed, using one or more of [dnscan](https://github.com/rbsec/dnscan), [subfinder](https://github.com/subfinder/subfinder), and [sublist3r](https://github.com/aboul3la/Sublist3r), plus [massdns](https://github.com/blechschmidt/massdns). Massdns is always run, in order to find valid domains that resolve to an IP address.  
 
 All discovered domains, whether they resolve or not, are stored in `all_discovered_domains.txt`. All resolved domains are stored in `all_resolved_domains.txt`. All discovered IP address are stored in `all_discovered_ips.txt`. See [Output](https://github.com/SolomonSklash/chomp-scan/wiki/Usage/#output) for more information on how and where output is stored.  
 
 [Altdns](https://github.com/infosec-au/altdns) can optionally be run in conjunction with massdns, in order to generate and resolve additional domains based on patterns and frequently used subdomain names.
+
 ### Screenshots
 Screenshots can optionally be taken of discovered resolvable domains using [aquatone](https://github.com/michenriksen/aquatone).
+
 ### Information Gathering
 Information gathering can optionally be performed with [subjack](https://github.com/haccer/subjack), [CORStest](https://github.com/RUB-NDS/CORStest), [S3Scanner](https://github.com/sa7mon/S3Scanner),  [bfac](https://github.com/mazen160/bfac),  [whatweb](https://github.com/urbanadventurer/whatweb/), [wafw00f](https://github.com/EnableSecurity/wafw00f), and [nikto](https://github.com/sullo/nikto).  
 
@@ -27,6 +30,7 @@ These tools are only run against resolvable domains to reduce false positives an
 
 ### Content Discovery
 Content discovery can optionally be performed with [inception](https://github.com/proabiral/inception), [waybackurls](https://github.com/tomnomnom/waybackurls), [ffuf](https://github.com/ffuf/ffuf), [gobuster](https://github.com/OJ/gobuster), and [dirsearch](https://github.com/maurosoria/dirsearch).  
+
 The output of ffuf and gobuster is parsed to remove empty results and to make indentifying promising targets easier. See [Output](https://github.com/SolomonSklash/chomp-scan/wiki/Usage/#output) for more details.
 
 ## Modes
@@ -37,7 +41,7 @@ There are 4 primary modes or ways of Chomp Scan. They are:
 * Non-interactive mode
 
 ### The CLI
-CLI mode is similar to any other command lined-based tool. The -h help command is self-explanatory and describes each command and its arguments.
+CLI mode is similar to any other command lined-based tool. The -h help command is self-explanatory and describes each flag and its arguments.
 
 The complete list of flags is below:
 ```
@@ -87,8 +91,10 @@ Usage of Chomp Scan:
 ```
 ### The Configuration File
 Chomp Scan supports the use of a configuration file to pick tools, set wordlists, and choose other settings. This provides the most granular control over all of possible options and is the recommended way of running Chomp Scan. See the [Configuration File](https://github.com/SolomonSklash/chomp-scan/wiki/Configuration-File) wiki page for details.
+
 ### Interactive Mode
 Interactive mode is a special mode that allows you to select each scanning phase and wordlist as the scan runs. Prompts will appear at each phase asking what tools and lists to use. It can be started by using the `-I` flag by itself from the command line. This mode cannot be combined with non-interactive mode (`-D`).
+
 ### Non-Interactive Mode
 Non-interactive mode allows you to start running Chomp Scan quickly without needing to look through and decide on each possible option and wordlist. It uses the following defaults:
 * Subdomain enumeration wordlist: short.
@@ -97,6 +103,7 @@ Non-interactive mode allows you to start running Chomp Scan quickly without need
 * Portscanning: yes.
 * Information gathering: yes.
 * Domains to scan: all unique discovered.
+
 ## Output
 For each run of Chomp Scan, a timestamped output directory is created, based on the domain name provided. This allows multiple runs against the same domain without overwriting older data, and allows for easy grepping. Optionally, the `-o` flag can be used, passing it a valid writable directory to use for storing output.
 
