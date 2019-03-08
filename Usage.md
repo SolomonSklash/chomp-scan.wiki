@@ -18,7 +18,7 @@ Subdomain enumeration is always performed, using one or more of [dnscan](https:/
 ### Screenshots
 Screenshots can optionally be taken of discovered resolvable domains using[aquatone](https://github.com/michenriksen/aquatone).
 ### Information Gathering
-Information gathering can optionally be performed with [subjack](https://github.com/haccer/subjack), [CORStest](https://github.com/RUB-NDS/CORStest), [S3Scanner](https://github.com/sa7mon/S3Scanner),  [bfac](https://github.com/mazen160/bfac),  [whatweb](https://github.com/urbanadventurer/whatweb/), [wafw00f](https://github.com/EnableSecurity/wafw00f), and [nikto](https://github.com/sullo/nikto).
+Information gathering can optionally be performed with [subjack](https://github.com/haccer/subjack), [CORStest](https://github.com/RUB-NDS/CORStest), [S3Scanner](https://github.com/sa7mon/S3Scanner),  [bfac](https://github.com/mazen160/bfac),  [whatweb](https://github.com/urbanadventurer/whatweb/), [wafw00f](https://github.com/EnableSecurity/wafw00f), and [nikto](https://github.com/sullo/nikto). These tolls are only run against resolvable domains to reduce false positives and speed up scan times. However some false positives are unavoidable, as some domains may resolve but only have ports open such as SSH and thus cannot be effectively assessed by web scanning tools.
 
 ## Modes
 There are 4 primary modes or ways of Chomp Scan. They are:
