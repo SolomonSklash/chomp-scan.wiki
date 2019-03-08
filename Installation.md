@@ -1,4 +1,6 @@
-Installing Chomp Scan is intended to be easy and straightforward. An installer script is included, and installation is as simple as running it and adding `$HOME/go/bin` to your $PATH. This can be done for Bash by running `source ~/.profile`, as the installer adds this to your `~/.profile`.
+Installing Chomp Scan is intended to be easy and straightforward. An installer script, `installer.sh`, is included, and installation is as simple as running it and adding `$HOME/go/bin` to your $PATH. This can be done for Bash by running `source ~/.profile`, as the installer adds this to `~/.profile` for you.
+
+You can verify that your path is correct by running `echo $PATH` and making sure that you see `/home/YOUR_USER/go/bin` in it.
 
 ### Go
 Chomp Scan uses multiple tools written in Go and thus requires a working Go installation. Go is installed via the install script to make installation easier.
