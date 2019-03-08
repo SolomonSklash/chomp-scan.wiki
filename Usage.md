@@ -111,7 +111,10 @@ For each run of Chomp Scan, a timestamped output directory is created, based on 
 
 The output of each tool is stored in the output directory, with certain tools using a subdirectory if they create a large number of output files.
 
-Add note about general output files here, and about parsing for ffuf and gobuster.
+Three primary output files are generated after each scan.
+`all_resolved_domains.txt` contains all domains discovered that resolve to an IP address. This is one of the first places you'll want to look after a scan completes.
+`all_discovered_domains.txt` contains all of the domains Chomp Scan found, whether they resolve to an IP address or not. Some domains may be old and no longer in use, and some may be used intermittently or for testing and thus worth keeping an eye on.
+`all_discovered_ips.txt` contains all the IP addresses that were found as a result of DNS lookups performed during the subdomain enumeration phase. This is also the input to masscan and nmap.
 
 Below is a breakdown of the output of each different tool, and the parsing, if any, that is done. The parsing is currently a work in progress, and more will be added in the future.
 
