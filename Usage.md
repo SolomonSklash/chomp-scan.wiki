@@ -4,6 +4,8 @@ Chomp Scan allows you to use multiple tools in a chain, feeding the results of o
 
 Chomp Scan begins with the domain name you would like to scan. During every run, subdomain enumeration will be performed. This generates the input for all other tools. This can be done with one of the three built-in named wordlists, SHORT, LONG, and HUGE, or with a custom wordlist you provide. A blacklist file can be supplied, which will prevent certain domain names from being scanned. Not that this will not prevent them from being resolved, but only from being used in later tools. HTTPS is the defaults for all URLs, but this can be changed via the `-H` flag.
 
+Chomp Scan uses the concept of interesting domains to focus on which domains to target. These interesting domains are based on the interesting.txt text file in the root of the chomp-scan directory. This a custom list of potentially interesting/valuable subdomain prefixes that allows Chomp Scan to focus on the most promising targets and save you time. By default, Chomp Scan uses these domains as they are found in the subdomain enumeration phase to feed the tools of the remaining phases. This behavior can be changed to scan all discovered resolvable domains by passing the `-a` flag.
+
 ## Phases
 Scanning is performed in up to four different phases:
 * Subdomain enumeration (always performed)
@@ -92,3 +94,6 @@ Non-interactive mode allows you to start running Chomp Scan quickly without need
 * Information gathering: yes.
 * Domains to scan: all unique discovered.
 ## Output
+For each run of Chomp Scan, a timestamped output directory is created, based on the domain name provided. This allows multiple runs against the same domain without overwriting older data, and allows for easy grepping. Optionally, the `-o` flag can be used, passing it a valid writable directory to use for storing output.
+
+The output of each tool is stored in the output directory, with certain tools using a subdirectory if they create a large number of output files.
