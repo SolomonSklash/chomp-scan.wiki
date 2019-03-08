@@ -1,6 +1,6 @@
 The Chomp Scan configuration file gives you complete granular control over all the tools and options that can be selected. It is the easiest and preferred way to run Chomp Scan.
 
-The config file is structured similar to an INI file, with different sections delimited by brackets ([section]).
+The config file is structured similar to an INI file, with different sections delimited by brackets, e.g.  [section].
 
 The [general] section contains general settings not specific to any one tool, such as using HTTP or HTTPS, the Notica URL parameter, a custom output directory, etc.
 
