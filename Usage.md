@@ -22,7 +22,8 @@ Screenshots can optionally be taken of discovered resolvable domains using [aqua
 Information gathering can optionally be performed with [subjack](https://github.com/haccer/subjack), [CORStest](https://github.com/RUB-NDS/CORStest), [S3Scanner](https://github.com/sa7mon/S3Scanner),  [bfac](https://github.com/mazen160/bfac),  [whatweb](https://github.com/urbanadventurer/whatweb/), [wafw00f](https://github.com/EnableSecurity/wafw00f), and [nikto](https://github.com/sullo/nikto).  
 These tools are only run against resolvable domains to reduce false positives and speed up scan times. However some false positives are unavoidable, as some domains may resolve but only have ports open such as SSH and thus cannot be effectively assessed by web scanning tools.
 ### Content Discovery
-Content discovery can optionally be performed with [inception](https://github.com/proabiral/inception), [waybackurls](https://github.com/tomnomnom/waybackurls), [ffuf](https://github.com/ffuf/ffuf), [gobuster](https://github.com/OJ/gobuster), and [dirsearch](https://github.com/maurosoria/dirsearch).
+Content discovery can optionally be performed with [inception](https://github.com/proabiral/inception), [waybackurls](https://github.com/tomnomnom/waybackurls), [ffuf](https://github.com/ffuf/ffuf), [gobuster](https://github.com/OJ/gobuster), and [dirsearch](https://github.com/maurosoria/dirsearch).  
+The output of ffuf and gobuster is parsed to remove empty results and to make indentifying promising targets easier. See [Output](https://github.com/SolomonSklash/chomp-scan/wiki/Usage/_edit#output) for more details.
 
 ## Modes
 There are 4 primary modes or ways of Chomp Scan. They are:
