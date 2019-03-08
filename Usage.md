@@ -107,7 +107,7 @@ Non-interactive mode allows you to start running Chomp Scan quickly without need
 * Domains to scan: *all unique discovered*.
 
 ## Output
-For each run of Chomp Scan, a timestamped output directory is created, based on the domain name provided. This allows multiple runs against the same domain without overwriting older data, and allows for easy grepping. Optionally, the `-o` flag can be used, passing it a valid writable directory to use for storing output.
+For each run of Chomp Scan, a timestamped output directory is created, based on the domain name provided. This allows multiple runs against the same domain without overwriting older data, and makes for easy grepping. Optionally, the `-o` flag or the [Configuration File](https://github.com/SolomonSklash/chomp-scan/wiki/Configuration-File) can be used, passing it a valid writable directory to use for storing output.
 
 The output of each tool is stored in the output directory, with certain tools using a subdirectory if they create a large number of output files.
 
