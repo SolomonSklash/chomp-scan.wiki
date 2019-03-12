@@ -162,3 +162,4 @@ Below is a breakdown of the output of each different tool, and the parsing, if a
 | subjack | `subjack-https-output.txt`, `subjack-http-output.txt` | None |
 | corstest | `CORStest-output.txt` | None |
 | s3scanner | `s3scanner-output.txt` | None |
+| rescope| `burp-scope.json` | None |
