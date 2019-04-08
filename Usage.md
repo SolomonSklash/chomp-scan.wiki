@@ -18,7 +18,7 @@ Scanning is performed in up to five different phases:
 * Content discovery (optional)
 
 ### Subdomain Enumeration
-Subdomain enumeration is always performed, using one or more of [dnscan](https://github.com/rbsec/dnscan), [subfinder](https://github.com/subfinder/subfinder), [sublist3r](https://github.com/aboul3la/Sublist3r), and [amass](https://github.com/OWASP/Amass), plus [massdns](https://github.com/blechschmidt/massdns). Massdns is always run, in order to find valid domains that resolve to an IP address. 
+Subdomain enumeration is always performed, using one or more of [dnscan](https://github.com/rbsec/dnscan), [subfinder](https://github.com/subfinder/subfinder), [sublist3r](https://github.com/aboul3la/Sublist3r), [knock](https://github.com/SolomonSklash/knock), and [amass](https://github.com/OWASP/Amass), plus [massdns](https://github.com/blechschmidt/massdns). Massdns is always run, in order to find valid domains that resolve to an IP address. 
 
 All discovered domains, whether they resolve or not, are stored in `all_discovered_domains.txt`. All resolved domains are stored in `all_resolved_domains.txt` and all discovered IP address are stored in `all_discovered_ips.txt`. Only unique subdomains and IPs are saved, as Chomp Scan automatically filters out duplicates. See [Output](https://github.com/SolomonSklash/chomp-scan/wiki/Usage/#output) for more information on how and where output is stored.  
 
@@ -144,6 +144,7 @@ Below is a breakdown of the output of each different tool, and the parsing, if a
 | dnscan | `dnscan-ips.txt`, `dnscan-domains.txt` | None |
 | subfinder | `subfinder-domains.txt` | None|
 | sublist3r | `sublist3r-output.txt` | None |
+| knock | `knock-output.txt` | None |
 | amass | `amass-output.txt` | None |
 | goaltdns | `goaltdns-output.txt` | None |
 | massdns | `massdns-appended.txt`, `massdns-CNAMEs.txt`, `massdns-result.txt ` | None |
