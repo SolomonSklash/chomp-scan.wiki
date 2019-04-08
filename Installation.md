@@ -5,7 +5,7 @@ Installing Chomp Scan is intended to be easy and straightforward. An installer s
 You can verify that your path is correct by running `echo $PATH` and making sure that you see `/home/YOUR_USER/go/bin` in it.
 
 ### Updating Chomp Scan
-Chomp Scan can be updated by re-running the `installer.sh` script. It will do a `git pull` on each tool cloned from GitHub, and will update any Go tools as well using the `go get -u` command.
+Chomp Scan can be updated by re-running the `installer.sh` script. It will do a `git pull` on each tool cloned from GitHub, and will update any Go tools as well using the `go get -u` command. If you used a custom path to install Chomp Scan, include that when you re-run the installer.
 
 ### Tools Directory and Path
 Chomp Scan does as check before running to make sure it can run all the tools it needs. By default, all the tools that are pulled from Github are placed in ~/bounty/tools. This directory is created for you by the install script. You can pass the installer script a valid file path in order to change where the Github tools installed to: `./installer.sh ~/some/path`. 
