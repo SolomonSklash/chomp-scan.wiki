@@ -18,3 +18,4 @@ Chomp Scan currently supports:
 * Kali Linux
 * Debian 9
 * Ubuntu 18.04
+* ParrotOS 4.6
